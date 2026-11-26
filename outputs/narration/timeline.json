@@ -1,0 +1,142 @@
+{
+  "lines": [
+    {
+      "shot": "s01",
+      "start": 0.35,
+      "end": 6.76,
+      "subtitle_en": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began."
+    },
+    {
+      "shot": "s02",
+      "start": 7.01,
+      "end": 10.63,
+      "subtitle_en": "The house she grew up in was not a safe place for her."
+    },
+    {
+      "shot": "s03",
+      "start": 13.35,
+      "end": 17.86,
+      "subtitle_en": "So one night, she decided that her life would be her own."
+    },
+    {
+      "shot": "s04",
+      "start": 20.35,
+      "end": 26.01,
+      "subtitle_en": "She left with almost nothing. No one walked with her. Only the road."
+    },
+    {
+      "shot": "s05",
+      "start": 27.35,
+      "end": 31.45,
+      "subtitle_en": "She came to Addis Ababa, a city where she knew no one."
+    },
+    {
+      "shot": "s06",
+      "start": 34.35,
+      "end": 40.88,
+      "subtitle_en": "She learned. Night after night, number after number, she wrote herself a new future."
+    },
+    {
+      "shot": "s07",
+      "start": 42.35,
+      "end": 46.89,
+      "subtitle_en": "She studied accounting, and she did not stop until she finished."
+    },
+    {
+      "shot": "s08",
+      "start": 49.35,
+      "end": 56.65,
+      "subtitle_en": "And one day, she graduated. The young woman who left with nothing held a degree with her own name on it."
+    },
+    {
+      "shot": "s09",
+      "start": 57.35,
+      "end": 64.53,
+      "subtitle_en": "Nobody gave her this life. She built it: her own home, her own family, her own way."
+    },
+    {
+      "shot": "s10",
+      "start": 64.78,
+      "end": 71.21,
+      "subtitle_en": "When I feel stuck, I remember her. She did not wait for permission. She made her own way."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.35,
+      "end": 3.994,
+      "text": "Everyone in our family knows my grandmother as strong."
+    },
+    {
+      "start": 3.994,
+      "end": 6.76,
+      "text": "Few of us know where that strength began."
+    },
+    {
+      "start": 7.01,
+      "end": 10.63,
+      "text": "The house she grew up in was not a safe place for her."
+    },
+    {
+      "start": 13.35,
+      "end": 17.86,
+      "text": "So one night, she decided that her life would be her own."
+    },
+    {
+      "start": 20.35,
+      "end": 26.01,
+      "text": "She left with almost nothing. No one walked with her. Only the road."
+    },
+    {
+      "start": 27.35,
+      "end": 31.45,
+      "text": "She came to Addis Ababa, a city where she knew no one."
+    },
+    {
+      "start": 34.35,
+      "end": 35.294,
+      "text": "She learned."
+    },
+    {
+      "start": 35.294,
+      "end": 40.88,
+      "text": "Night after night, number after number, she wrote herself a new future."
+    },
+    {
+      "start": 42.35,
+      "end": 46.89,
+      "text": "She studied accounting, and she did not stop until she finished."
+    },
+    {
+      "start": 49.35,
+      "end": 51.264,
+      "text": "And one day, she graduated."
+    },
+    {
+      "start": 51.264,
+      "end": 56.65,
+      "text": "The young woman who left with nothing held a degree with her own name on it."
+    },
+    {
+      "start": 57.35,
+      "end": 60.852,
+      "text": "Nobody gave her this life. She built it:"
+    },
+    {
+      "start": 60.852,
+      "end": 64.53,
+      "text": "her own home, her own family, her own way."
+    },
+    {
+      "start": 64.78,
+      "end": 67.264,
+      "text": "When I feel stuck, I remember her."
+    },
+    {
+      "start": 67.264,
+      "end": 71.21,
+      "text": "She did not wait for permission. She made her own way."
+    }
+  ],
+  "warnings": []
+}

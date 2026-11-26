@@ -1,0 +1,9 @@
+{
+  "fingerprint": "b21c08fe43e3d32a",
+  "run_id": "20261126T143512Z-b284f8",
+  "created": "2026-11-26T14:44:18+00:00",
+  "provider": "kenburns",
+  "model": "ffmpeg-zoompan",
+  "seed": null,
+  "latency_s": 5.23
+}

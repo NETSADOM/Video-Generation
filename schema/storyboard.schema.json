@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/heritage-short/storyboard.schema.json",
+  "title": "Heritage Short storyboard",
+  "description": "The single contract between every pipeline stage. Each stage reads this file and writes only its own outputs.",
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "audience",
+    "language",
+    "style",
+    "characters",
+    "shots",
+    "music",
+    "end_card"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "logline": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "object",
+      "required": [
+        "who",
+        "should_feel"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "who": {
+          "type": "string",
+          "minLength": 1
+        },
+        "should_feel": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "language": {
+      "type": "object",
+      "required": [
+        "narration",
+        "subtitles"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "narration": {
+          "type": "string",
+          "description": "BCP-47 code of the narration language, e.g. am-ET",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        },
+        "subtitles": {
+          "type": "string",
+          "const": "en"
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "required": [
+        "visual",
+        "negative"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "visual": {
+          "type": "string",
+          "description": "Style suffix appended to every keyframe prompt so shots match."
+        },
+        "negative": {
+          "type": "string"
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Base seed; each shot adds its index unless it sets its own."
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "description"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 10,
+            "description": "Fixed physical description injected verbatim into every prompt that features the character."
+          },
+          "reference_image": {
+            "type": "string",
+            "description": "Optional path to a reference image (a consented family photo or generated character sheet)."
+          },
+          "real_person": {
+            "type": "boolean",
+            "default": false,
+            "description": "True if this character depicts or voices a real person. Then consent_id is required and must appear in ETHICS.md (the grading gate)."
+          },
+          "consent_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{2}$",
+            "description": "Row id in ETHICS.md consent table, e.g. C01"
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration",
+          "purpose",
+          "keyframe_prompt",
+          "motion_prompt",
+          "narration"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[0-9]{2}$"
+          },
+          "duration": {
+            "type": "number",
+            "minimum": 2,
+            "maximum": 15
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Why this shot exists: the reason you can state."
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "keyframe_prompt": {
+            "type": "string",
+            "minLength": 10
+          },
+          "motion_prompt": {
+            "type": "string",
+            "minLength": 3
+          },
+          "camera": {
+            "type": "string",
+            "enum": [
+              "static",
+              "push_in",
+              "pull_out",
+              "pan_left",
+              "pan_right",
+              "tilt_up",
+              "tilt_down"
+            ],
+            "default": "push_in"
+          },
+          "seed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "transition": {
+            "type": "string",
+            "enum": [
+              "cut",
+              "fade"
+            ],
+            "default": "cut"
+          },
+          "narration": {
+            "type": "object",
+            "required": [
+              "text",
+              "subtitle_en"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "description": "Narration in the narration language. Empty string = no voice on this shot."
+              },
+              "subtitle_en": {
+                "type": "string"
+              },
+              "delivery": {
+                "type": "string",
+                "description": "Style direction for the TTS voice, e.g. 'warm, slow, remembering'."
+              }
+            }
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "prompt",
+        "cues"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 5
+        },
+        "lyrics": {
+          "type": "string",
+          "default": "[instrumental]"
+        },
+        "bpm": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 200
+        },
+        "key": {
+          "type": "string"
+        },
+        "duck_db": {
+          "type": "number",
+          "maximum": 0,
+          "default": -14,
+          "description": "How far the score drops under the voice."
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "at_shot",
+              "intent"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "at_shot": {
+                "type": "string",
+                "pattern": "^s[0-9]{2}$"
+              },
+              "intent": {
+                "type": "string"
+              },
+              "level": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5
+              }
+            }
+          }
+        },
+        "candidates": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "default": 3,
+          "description": "How many score candidates to generate (seed, seed+1, ...)."
+        },
+        "chosen": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Which candidate becomes score.wav (1-based). Record why in EXPERIMENTS.md."
+        },
+        "chosen_reason": {
+          "type": "string"
+        }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "required": [
+        "lines",
+        "duration"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 8
+        }
+      }
+    },
+    "providers": {
+      "type": "object",
+      "description": "Ordered fallback chains per stage. First provider that succeeds wins.",
+      "additionalProperties": false,
+      "properties": {
+        "keyframes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "music": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "narration": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "script": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

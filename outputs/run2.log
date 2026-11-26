@@ -1,0 +1,67 @@
+storyboard ok: 'The Road to the Saturday Market', 10 shots, 75s, run 20261126T141013Z-37b5b2
+[keyframes]
+  char_grandmother: cached (pollinations)
+  s01: gemini_image failed [NotConfigured] GEMINI_API_KEY not set
+  s01: hf_flux failed [NotConfigured] HF_TOKEN not set
+  s01: pollinations ok in 8.4s
+    pacing pollinations: waiting 38s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:11:04.363Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 30s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:11:49.787Z","fixUrl":"https); retry 3/4 in 12s
+    pacing pollinations: waiting 31s (anonymous rate limit)
+  s02: pollinations ok in 135.2s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+  s03: pollinations ok in 51.2s
+    pacing pollinations: waiting 35s (anonymous rate limit)
+    transient failure (HTTP 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 1s, or get unlimited images with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:14:07.841Z","fixUrl":"https://enter.p); retry 2/4 in 3s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+  s04: pollinations ok in 89.3s
+    pacing pollinations: waiting 38s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:15:40.047Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 31s (anonymous rate limit)
+  s05: pollinations ok in 90.5s
+    pacing pollinations: waiting 39s (anonymous rate limit)
+  s06: pollinations ok in 45.8s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:17:59.764Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 29s (anonymous rate limit)
+  s07: pollinations ok in 93.7s
+    pacing pollinations: waiting 38s (anonymous rate limit)
+  s08: pollinations ok in 46.7s
+    pacing pollinations: waiting 37s (anonymous rate limit)
+  s09: pollinations ok in 49.4s
+    pacing pollinations: waiting 34s (anonymous rate limit)
+    transient failure (HTTP 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 image every 45 seconds per IP. Retry after 2s, or get unlimited images with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:21:03.106Z","fixUrl":"https://enter.p); retry 2/4 in 4s
+    pacing pollinations: waiting 38s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T14:21:50.105Z","fixUrl":"https); retry 3/4 in 12s
+    pacing pollinations: waiting 29s (anonymous rate limit)
+  s10: pollinations ok in 132.0s
+[shots]
+  s01: wan_gradio failed [NotConfigured] WAN_ENDPOINT not set (start gpu/wan_server.py on Colab/Kaggle and paste its URL)
+  s01: kenburns ok in 6.9s
+  s02: kenburns ok in 5.3s
+  s03: kenburns ok in 5.0s
+  s04: kenburns ok in 5.0s
+  s05: kenburns ok in 5.2s
+  s06: kenburns ok in 5.4s
+  s07: kenburns ok in 5.2s
+  s08: kenburns ok in 5.4s
+  s09: kenburns ok in 5.5s
+  s10: kenburns ok in 6.6s
+[music]
+  score: cached (procedural)
+[narration]
+  s01: cached (edge_tts)
+  s02: cached (edge_tts)
+  s03: cached (edge_tts)
+  s05: cached (edge_tts)
+  s06: cached (edge_tts)
+  s07: cached (edge_tts)
+  s08: cached (edge_tts)
+  s09: cached (edge_tts)
+  s10: cached (edge_tts)
+  timeline: 9 lines, 17 subtitle cards
+[assemble:final]
+  wrote outputs\final\film_16x9.mp4
+  wrote outputs\final\film_9x16.mp4
+done in 950s - see runs.jsonl (run_id=20261126T141013Z-37b5b2)

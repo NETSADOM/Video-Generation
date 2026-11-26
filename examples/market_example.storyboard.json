@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "title": "The Road to the Saturday Market",
+  "logline": "DRAFT EXAMPLE - replace with your own family story. A grandmother's weekly walk to the market in Dessie, and the proverb she carried with her.",
+  "audience": {
+    "who": "My family, especially cousins abroad who never walked this road with her",
+    "should_feel": "That her patience is something they inherited, and that the road still exists"
+  },
+  "language": {
+    "narration": "en-US",
+    "subtitles": "en"
+  },
+  "style": {
+    "visual": "warm painterly film still, soft morning light, highland Ethiopia, muted ochre and green palette, 35mm film grain, shallow depth of field, cinematic composition",
+    "negative": "text, watermark, logo, extra fingers, distorted face, cartoon, oversaturated",
+    "seed": 4127
+  },
+  "characters": [
+    {
+      "id": "grandmother",
+      "description": "an elderly Ethiopian woman in her seventies, slim, kind deep-set eyes, white netela shawl with a thin green-yellow-red border over her head, long white cotton dress, small silver cross pendant, walking stick of dark olive wood",
+      "real_person": false
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "duration": 7,
+      "camera": "push_in",
+      "transition": "fade",
+      "purpose": "Establish place before person: the hills she walked every week",
+      "keyframe_prompt": "wide establishing shot of green terraced hills around Dessie at dawn, mist in the valleys, a dirt road winding down toward a small town",
+      "motion_prompt": "slow drift forward, mist moving gently across the valley",
+      "narration": {
+        "text": "Every Saturday, before the sun cleared the hills, my grandmother was already on the road.",
+        "subtitle_en": "Every Saturday, before the sun cleared the hills, my grandmother was already on the road.",
+        "delivery": "warm, slow, remembering"
+      }
+    },
+    {
+      "id": "s02",
+      "duration": 7,
+      "camera": "static",
+      "characters": [
+        "grandmother"
+      ],
+      "purpose": "Introduce her through a small ritual, not a portrait",
+      "keyframe_prompt": "close-up of weathered hands tying a woven basket closed with a cord, a doorway of a mud-brick house behind, early light",
+      "motion_prompt": "hands slowly pull the cord tight, light flickers softly",
+      "narration": {
+        "text": "She packed the same basket the same way: coffee on the bottom, eggs wrapped in cloth on top.",
+        "subtitle_en": "She packed the same basket the same way: coffee on the bottom, eggs wrapped in cloth on top.",
+        "delivery": "fond, a little amused"
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 7,
+      "camera": "pan_right",
+      "characters": [
+        "grandmother"
+      ],
+      "purpose": "Show the scale of the walk",
+      "keyframe_prompt": "the woman seen from behind walking down a long dirt road between eucalyptus trees, basket on her arm, walking stick in hand",
+      "motion_prompt": "she walks steadily away from camera, eucalyptus leaves sway",
+      "narration": {
+        "text": "Three hours down. Three hours back. She never once called it far.",
+        "subtitle_en": "Three hours down. Three hours back. She never once called it far.",
+        "delivery": "plain, steady"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 6,
+      "camera": "push_in",
+      "purpose": "Arrival: the noise and colour of the market as reward",
+      "keyframe_prompt": "a busy open-air highland market, piles of red onions and berbere spice, colourful umbrellas, donkeys, people bargaining, morning sun",
+      "motion_prompt": "people move through the market, umbrellas ripple in the breeze",
+      "narration": {
+        "text": "",
+        "subtitle_en": "",
+        "delivery": ""
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 8,
+      "camera": "static",
+      "characters": [
+        "grandmother"
+      ],
+      "purpose": "The bargain: her character in action",
+      "keyframe_prompt": "the woman seated on a low stool at a market stall, calmly holding up three fingers to a younger vendor, eggs in her basket",
+      "motion_prompt": "she raises her hand slowly, the vendor laughs and shakes his head",
+      "narration": {
+        "text": "She never raised her voice to bargain. She just waited. Everyone knew she would wait longer than they could.",
+        "subtitle_en": "She never raised her voice to bargain. She just waited. Everyone knew she would wait longer than they could.",
+        "delivery": "quiet pride"
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 7,
+      "camera": "push_in",
+      "characters": [
+        "grandmother"
+      ],
+      "purpose": "Plant the proverb: the emotional key of the film",
+      "keyframe_prompt": "medium close-up of the woman smiling patiently, eyes half closed, warm backlight through dust in the air",
+      "motion_prompt": "she smiles slowly, dust drifts through the light",
+      "narration": {
+        "text": "When I was impatient, she would say: slowly, slowly, an egg will walk on its own legs.",
+        "subtitle_en": "When I was impatient, she would say: slowly, slowly, an egg will walk on its own legs.",
+        "delivery": "tender, slower on the proverb"
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 7,
+      "camera": "tilt_down",
+      "purpose": "Visual metaphor for the proverb",
+      "keyframe_prompt": "a single brown egg resting in straw inside a woven basket, soft golden light, very shallow depth of field",
+      "motion_prompt": "the straw shifts slightly, light warms",
+      "narration": {
+        "text": "I did not understand it then. I thought eggs were for selling.",
+        "subtitle_en": "I did not understand it then. I thought eggs were for selling.",
+        "delivery": "light, self-mocking"
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 7,
+      "camera": "pan_left",
+      "characters": [
+        "grandmother"
+      ],
+      "purpose": "The return: time passing, the cost of the walk",
+      "keyframe_prompt": "the woman walking uphill on the dirt road at sunset, long shadow, basket now lighter, hills glowing orange",
+      "motion_prompt": "she climbs slowly, her shadow stretches, sun sinks",
+      "narration": {
+        "text": "She walked that road for forty years. Patience was not something she preached. It was something she did.",
+        "subtitle_en": "She walked that road for forty years. Patience was not something she preached. It was something she did.",
+        "delivery": "slower, heavier"
+      }
+    },
+    {
+      "id": "s09",
+      "duration": 7,
+      "camera": "pull_out",
+      "purpose": "Bridge to the present: the road still exists",
+      "keyframe_prompt": "the same dirt road today, empty, a new power line along it, morning mist, a single eucalyptus tree",
+      "motion_prompt": "camera slowly pulls back, mist lifts",
+      "narration": {
+        "text": "The road is still there. Now there is a bus.",
+        "subtitle_en": "The road is still there. Now there is a bus.",
+        "delivery": "small smile in the voice"
+      }
+    },
+    {
+      "id": "s10",
+      "duration": 8,
+      "camera": "push_in",
+      "transition": "fade",
+      "purpose": "Hand the inheritance to the viewer",
+      "keyframe_prompt": "a young person's hands carefully holding a woven basket on a city balcony at dawn, hills visible far in the distance",
+      "motion_prompt": "the hands tighten gently around the basket, light rises",
+      "narration": {
+        "text": "But when I am impatient, I still hear her. Slowly, slowly.",
+        "subtitle_en": "But when I am impatient, I still hear her. Slowly, slowly.",
+        "delivery": "almost a whisper on the last words"
+      }
+    }
+  ],
+  "music": {
+    "prompt": "gentle Ethiopian-inspired instrumental, solo krar and soft masenqo, tizita mode, slow and nostalgic, warm, sparse, no drums at first, light kebero enters in the middle",
+    "lyrics": "[instrumental]",
+    "bpm": 72,
+    "key": "C minor (tizita)",
+    "duck_db": -14,
+    "cues": [
+      {
+        "at_shot": "s01",
+        "intent": "sparse, single instrument, morning",
+        "level": 0.6
+      },
+      {
+        "at_shot": "s04",
+        "intent": "lift: market energy, percussion enters",
+        "level": 1.0
+      },
+      {
+        "at_shot": "s06",
+        "intent": "pull back to near-silence for the proverb",
+        "level": 0.4
+      },
+      {
+        "at_shot": "s08",
+        "intent": "full warmth, resolve toward the end",
+        "level": 0.9
+      }
+    ],
+    "candidates": 3,
+    "chosen": 1,
+    "chosen_reason": "TODO: listen to outputs/music/score_c1..c3.wav and write why"
+  },
+  "end_card": {
+    "lines": [
+      "For Emama",
+      "Made with AI: images, motion, music and voice are generated.",
+      "Story and direction by the family."
+    ],
+    "duration": 4
+  },
+  "providers": {
+    "keyframes": [
+      "gemini_image",
+      "cloudflare",
+      "hf_flux",
+      "pollinations",
+      "placeholder"
+    ],
+    "shots": [
+      "wan_gradio",
+      "kenburns"
+    ],
+    "music": [
+      "acestep_gradio",
+      "procedural"
+    ],
+    "narration": [
+      "gemini_tts",
+      "edge_tts",
+      "silent"
+    ]
+  }
+}

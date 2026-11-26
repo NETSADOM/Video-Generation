@@ -1,0 +1,56 @@
+storyboard ok: 'The Road to the Saturday Market', 10 shots, 75s, run 20261126T143512Z-b284f8
+[keyframes]
+  char_grandmother: gemini_image failed [NotConfigured] GEMINI_API_KEY not set
+  char_grandmother: hf_flux failed [NotConfigured] HF_TOKEN not set
+  char_grandmother: pollinations ok in 1.8s
+    pacing pollinations: waiting 44s (anonymous rate limit)
+  s01: pollinations ok in 45.4s
+    pacing pollinations: waiting 45s (anonymous rate limit)
+  s02: pollinations ok in 46.1s
+    pacing pollinations: waiting 45s (anonymous rate limit)
+  s03: pollinations ok in 46.2s
+    pacing pollinations: waiting 44s (anonymous rate limit)
+  s04: pollinations ok in 46.3s
+    pacing pollinations: waiting 44s (anonymous rate limit)
+  s05: pollinations ok in 45.4s
+    pacing pollinations: waiting 45s (anonymous rate limit)
+  s06: pollinations ok in 47.3s
+    pacing pollinations: waiting 44s (anonymous rate limit)
+  s07: pollinations ok in 103.2s
+    pacing pollinations: waiting 42s (anonymous rate limit)
+  s08: pollinations ok in 45.2s
+    pacing pollinations: waiting 43s (anonymous rate limit)
+  s09: pollinations ok in 48.4s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+  s10: pollinations ok in 42.9s
+[shots]
+  s01: wan_gradio failed [NotConfigured] WAN_ENDPOINT not set (start gpu/wan_server.py on Colab/Kaggle and paste its URL)
+  s01: kenburns ok in 8.8s
+  s02: kenburns ok in 6.2s
+  s03: kenburns ok in 5.8s
+  s04: kenburns ok in 5.2s
+  s05: kenburns ok in 5.5s
+  s06: kenburns ok in 6.5s
+  s07: kenburns ok in 6.8s
+  s08: kenburns ok in 5.6s
+  s09: kenburns ok in 6.1s
+  s10: kenburns ok in 6.9s
+[music]
+  score: acestep_gradio failed [NotConfigured] ACESTEP_ENDPOINT not set (start gpu/acestep_server.py and paste its URL)
+  score: procedural ok in 4.2s
+[narration]
+  s01: gemini_tts failed [NotConfigured] GEMINI_API_KEY not set
+  s01: edge_tts ok in 4.6s
+  s02: edge_tts ok in 3.8s
+  s03: edge_tts ok in 3.1s
+  s05: edge_tts ok in 2.6s
+  s06: edge_tts ok in 2.7s
+  s07: edge_tts ok in 2.7s
+  s08: edge_tts ok in 3.8s
+  s09: edge_tts ok in 3.1s
+  s10: edge_tts ok in 2.7s
+  timeline: 9 lines, 17 subtitle cards
+[assemble:final]
+  wrote outputs\final\film_16x9.mp4
+  wrote outputs\final\film_9x16.mp4
+done in 632s - see runs.jsonl (run_id=20261126T143512Z-b284f8)

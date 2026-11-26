@@ -1,0 +1,9 @@
+{
+  "fingerprint": "2b0053501e95aa35",
+  "run_id": "20261126T143512Z-b284f8",
+  "created": "2026-11-26T14:39:52+00:00",
+  "provider": "pollinations",
+  "model": "pollinations/flux",
+  "seed": 4132,
+  "latency_s": 47.29
+}

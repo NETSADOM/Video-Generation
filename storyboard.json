@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "title": "She Made Her Own Way",
+  "logline": "My grandmother left a home that was not safe, came to Addis Ababa alone, studied, and graduated with a degree in accounting. Everything she has, she built.",
+  "audience": {
+    "who": "My family, especially the younger women and cousins abroad who know her as a strong grandmother but not the story of how she became one",
+    "should_feel": "Proud of her and sure that her strength is something they inherited: you can leave what harms you and build your own life"
+  },
+  "language": {
+    "narration": "en-US",
+    "subtitles": "en"
+  },
+  "style": {
+    "visual": "warm painterly film still, mid-20th-century Ethiopia, soft natural light, muted earth tones with touches of gold, 35mm film grain, shallow depth of field, dignified and cinematic, no violence shown",
+    "negative": "text, watermark, logo, violence, injury, blood, crying close-up, extra fingers, distorted face, cartoon, oversaturated, modern smartphones",
+    "seed": 5309
+  },
+  "characters": [
+    {
+      "id": "granny_young",
+      "description": "a young Ethiopian woman of about twenty, slim, upright posture, determined calm eyes, hair braided close to the head in neat rows, plain cream cotton dress with a thin woven border, a simple white netela over her shoulders",
+      "real_person": true,
+      "consent_id": "C01"
+    },
+    {
+      "id": "granny_today",
+      "description": "an elderly Ethiopian woman in her seventies with the same determined calm eyes, upright posture, short grey hair under a white netela, small gold earrings, reading glasses on a cord",
+      "real_person": true,
+      "consent_id": "C01"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "duration": 6,
+      "camera": "push_in",
+      "transition": "fade",
+      "characters": [
+        "granny_today"
+      ],
+      "purpose": "Hook: open on the woman everyone knows today, before we learn where her strength began",
+      "keyframe_prompt": "the elderly woman seated by a sunlit window in a modest Addis Ababa living room, looking straight ahead with quiet strength",
+      "motion_prompt": "she slowly lifts her gaze toward the window, curtain moves gently",
+      "narration": {
+        "text": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began.",
+        "subtitle_en": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began.",
+        "delivery": "warm, steady, inviting"
+      }
+    },
+    {
+      "id": "s02",
+      "duration": 7,
+      "camera": "static",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "Name the danger without showing violence: a closed door and a young woman turned away from it",
+      "keyframe_prompt": "dusk in a rural compound, a heavy closed wooden door in shadow, the young woman standing apart in the foreground turned away from it, arms folded, dim orange light",
+      "motion_prompt": "the light fades slowly, she stays still, a faint wind moves dust",
+      "narration": {
+        "text": "The house she grew up in was not a safe place for her.",
+        "subtitle_en": "The house she grew up in was not a safe place for her.",
+        "delivery": "quiet, serious, slower"
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 7,
+      "camera": "push_in",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "The decision: the turning point of her life happens in one small private act",
+      "keyframe_prompt": "night, close shot of the young woman's hands tying a small cloth bundle by the light of a kerosene lamp, her face half lit and resolute",
+      "motion_prompt": "her hands pull the knot tight, the lamp flame flickers",
+      "narration": {
+        "text": "So one night, she decided that her life would be her own.",
+        "subtitle_en": "So one night, she decided that her life would be her own.",
+        "delivery": "firm, a small rise on 'her own'"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 7,
+      "camera": "pull_out",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "The escape: alone and small in a big landscape, to show the courage it took",
+      "keyframe_prompt": "early dawn, the young woman seen from behind walking alone on a long dirt road through highland fields, small cloth bundle in her hand, mist on the hills",
+      "motion_prompt": "she walks steadily away from camera, mist drifts over the fields",
+      "narration": {
+        "text": "She left with almost nothing. No one walked with her. Only the road.",
+        "subtitle_en": "She left with almost nothing. No one walked with her. Only the road.",
+        "delivery": "measured, pauses between sentences"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 7,
+      "camera": "tilt_up",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "Arrival: the city is both frightening and full of possibility",
+      "keyframe_prompt": "a busy Addis Ababa street in the mid-20th century, old blue and white buses, eucalyptus trees, the young woman holding her bundle and looking up at tall buildings",
+      "motion_prompt": "people and a bus pass, she looks up slowly",
+      "narration": {
+        "text": "She came to Addis Ababa, a city where she knew no one.",
+        "subtitle_en": "She came to Addis Ababa, a city where she knew no one.",
+        "delivery": "a little wonder in the voice"
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 8,
+      "camera": "push_in",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "The long work: learning as daily discipline, not a montage of luck",
+      "keyframe_prompt": "night, the young woman studying at a small wooden table by kerosene lamp light, an open notebook full of handwritten numbers, a pencil in her hand",
+      "motion_prompt": "she writes figures carefully, turns a page, the flame flickers",
+      "narration": {
+        "text": "She learned. Night after night, number after number, she wrote herself a new future.",
+        "subtitle_en": "She learned. Night after night, number after number, she wrote herself a new future.",
+        "delivery": "rhythmic, building"
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 7,
+      "camera": "pan_right",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "She belongs: the outsider is now a student among students",
+      "keyframe_prompt": "a mid-20th-century college classroom in Addis Ababa, rows of wooden desks, a chalkboard with accounting ledger columns, the young woman seated in the front row taking notes",
+      "motion_prompt": "slow pan across the classroom to her, she looks up at the board",
+      "narration": {
+        "text": "She studied accounting, and she did not stop until she finished.",
+        "subtitle_en": "She studied accounting, and she did not stop until she finished.",
+        "delivery": "proud, steady"
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 8,
+      "camera": "push_in",
+      "characters": [
+        "granny_young"
+      ],
+      "purpose": "The payoff: graduation, the emotional peak of the film",
+      "keyframe_prompt": "the young woman in a black graduation gown and cap, holding a rolled diploma with both hands, standing in bright sunlight outside a stone university building, smiling with quiet pride",
+      "motion_prompt": "she lifts the diploma slightly and smiles, sunlight flares",
+      "narration": {
+        "text": "And one day, she graduated. The young woman who left with nothing held a degree with her own name on it.",
+        "subtitle_en": "And one day, she graduated. The young woman who left with nothing held a degree with her own name on it.",
+        "delivery": "joyful, let 'her own name' land"
+      }
+    },
+    {
+      "id": "s09",
+      "duration": 7,
+      "camera": "pull_out",
+      "characters": [
+        "granny_today"
+      ],
+      "purpose": "The life she built: return to the present to show what the courage made",
+      "keyframe_prompt": "the elderly woman at home in Addis Ababa today, a framed graduation photograph on the wall behind her, warm afternoon light, cups of coffee on a small table",
+      "motion_prompt": "camera pulls back slowly, steam rises from the coffee",
+      "narration": {
+        "text": "Nobody gave her this life. She built it: her own home, her own family, her own way.",
+        "subtitle_en": "Nobody gave her this life. She built it: her own home, her own family, her own way.",
+        "delivery": "warm, slower"
+      }
+    },
+    {
+      "id": "s10",
+      "duration": 8,
+      "camera": "push_in",
+      "transition": "fade",
+      "purpose": "Hand the inheritance to the viewer: her story becomes their courage",
+      "keyframe_prompt": "a young woman's hands holding an old framed graduation photograph close, soft morning light in a modern Addis Ababa apartment, city visible through the window",
+      "motion_prompt": "the hands hold the photo closer, light rises",
+      "narration": {
+        "text": "When I feel stuck, I remember her. She did not wait for permission. She made her own way.",
+        "subtitle_en": "When I feel stuck, I remember her. She did not wait for permission. She made her own way.",
+        "delivery": "intimate, almost a whisper on the last sentence"
+      }
+    }
+  ],
+  "music": {
+    "prompt": "Ethiopian-inspired instrumental, solo masenqo and krar, begins sombre and sparse in a minor pentatonic mode, gradually builds hope, warm kebero drum enters at the triumph, resolves gently",
+    "lyrics": "[instrumental]",
+    "bpm": 70,
+    "key": "C minor pentatonic (tizita minor)",
+    "duck_db": -14,
+    "candidates": 3,
+    "chosen": 1,
+    "chosen_reason": "TODO: listen to outputs/music/score_c1..c3.wav and write why",
+    "cues": [
+      {
+        "at_shot": "s01",
+        "intent": "quiet, warm opening",
+        "level": 0.5
+      },
+      {
+        "at_shot": "s02",
+        "intent": "low and tense, almost silent",
+        "level": 0.35
+      },
+      {
+        "at_shot": "s04",
+        "intent": "movement, a pulse begins",
+        "level": 0.6
+      },
+      {
+        "at_shot": "s06",
+        "intent": "building, determined",
+        "level": 0.8
+      },
+      {
+        "at_shot": "s08",
+        "intent": "triumph, drum enters, fullest moment",
+        "level": 1.0
+      },
+      {
+        "at_shot": "s10",
+        "intent": "warm resolve, fade to end card",
+        "level": 0.7
+      }
+    ]
+  },
+  "end_card": {
+    "lines": [
+      "For Shewaye, my grandmother",
+      "Made with AI: images, motion, music and voice are generated. Her story is real.",
+      "Told with her permission."
+    ],
+    "duration": 4
+  },
+  "providers": {
+    "keyframes": [
+      "gemini_image",
+      "cloudflare",
+      "hf_flux",
+      "pollinations",
+      "placeholder"
+    ],
+    "shots": [
+      "wan_gradio",
+      "kenburns"
+    ],
+    "music": [
+      "acestep_gradio",
+      "procedural"
+    ],
+    "narration": [
+      "gemini_tts",
+      "edge_tts",
+      "silent"
+    ]
+  }
+}

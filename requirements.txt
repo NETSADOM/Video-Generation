@@ -1,0 +1,14 @@
+# core (CPU, runs anywhere)
+jsonschema>=4.20
+numpy>=1.26
+scipy>=1.11
+pillow>=10.0
+requests>=2.31
+python-dotenv>=1.0
+imageio-ffmpeg>=0.5     # bundled ffmpeg if none on PATH
+# providers
+google-genai>=1.0       # Gemini image + TTS
+edge-tts>=6.1           # keyless TTS fallback (Amharic voices)
+gradio_client>=1.0      # talks to gpu/*_server.py on Colab/Kaggle
+# dev
+pytest>=8

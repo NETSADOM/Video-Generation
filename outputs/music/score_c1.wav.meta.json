@@ -1,0 +1,9 @@
+{
+  "fingerprint": "cf5c49cf9bf4eee8",
+  "run_id": "20261126T160500Z-bd7e19",
+  "created": "2026-11-26T16:05:07+00:00",
+  "provider": "procedural",
+  "model": "numpy-tizita-synth",
+  "seed": 5309,
+  "latency_s": 5.22
+}
