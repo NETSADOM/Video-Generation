@@ -147,8 +147,9 @@ def render_subtitle(text: str, w: int, h: int, path: Path) -> None:
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     line_h = int(size * 1.3)
-    # vertical: sit above the bottom ~22% that social apps cover with captions/buttons
-    base = int(h * 0.74) if vertical else h - 70 - line_h * len(lines)
+    # vertical: sit above the bottom ~35% that TikTok/Reels cover with captions and buttons
+    # (near-final feedback: at 0.74 of the height the card was too close to the app icons)
+    base = int(h * 0.62) if vertical else h - 70 - line_h * len(lines)
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=font)
         x, y = (w - tw) / 2, base + i * line_h

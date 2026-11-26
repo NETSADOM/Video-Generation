@@ -209,6 +209,11 @@
               "delivery": {
                 "type": "string",
                 "description": "Style direction for the TTS voice, e.g. 'warm, slow, remembering'."
+              },
+              "rate": {
+                "type": "string",
+                "pattern": "^[+-]\\d{1,2}%$",
+                "description": "Optional speaking-rate override for this line, e.g. '-16%' (Edge TTS). Gemini TTS uses delivery instead."
               }
             }
           }

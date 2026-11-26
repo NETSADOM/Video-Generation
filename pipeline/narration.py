@@ -64,7 +64,7 @@ def gemini_tts(*, out: Path, text: str, delivery: str, lang: str, **_) -> Result
     return Result("gemini_tts", model, {"voice": voice, "lang": lang, "delivery": delivery, "chars": len(text)})
 
 
-def edge_tts(*, out: Path, text: str, lang: str, **_) -> Result:
+def edge_tts(*, out: Path, text: str, lang: str, rate: str = "", **_) -> Result:
     try:
         import edge_tts as et
     except ImportError as e:
@@ -72,7 +72,7 @@ def edge_tts(*, out: Path, text: str, lang: str, **_) -> Result:
     voice = os.environ.get("EDGE_VOICE") or EDGE_VOICES.get(lang.split("-")[0])
     if not voice:
         raise NotConfigured(f"no Edge voice mapped for {lang}; set EDGE_VOICE")
-    rate = os.environ.get("EDGE_RATE", "-8%")
+    rate = rate or os.environ.get("EDGE_RATE", "-8%")  # per-line narration.rate wins over the global default
     mp3 = out.with_suffix(".mp3")
     try:
         asyncio.run(et.Communicate(text, voice, rate=rate).save(str(mp3)))
@@ -111,8 +111,11 @@ def build_timeline(sb: dict, durations: dict[str, float]) -> tuple[list[dict], l
     return lines, warnings
 
 
-def split_subtitle(text: str, max_chars: int = 84) -> list[str]:
-    """Break at sentence then clause boundaries so each card is <= 2 lines of 42."""
+SUB_MAX_CHARS = 30  # one line per card on a 9:16 phone (radio/near-final feedback: two-line cards were too fast)
+
+
+def split_subtitle(text: str, max_chars: int = SUB_MAX_CHARS) -> list[str]:
+    """Break at sentence then clause boundaries so each card is a single line of <= max_chars."""
     parts = re.split(r"(?<=[.!?:;])\s+", text.strip())
     chunks: list[str] = []
     for p in parts:
@@ -125,7 +128,7 @@ def split_subtitle(text: str, max_chars: int = 84) -> list[str]:
             chunks.append(p)
     merged: list[str] = []
     for c in chunks:  # re-join very short fragments
-        if merged and len(merged[-1]) + len(c) + 1 <= max_chars and len(c) < 25:
+        if merged and len(merged[-1]) + len(c) + 1 <= max_chars and len(c) < max_chars // 3:
             merged[-1] += " " + c
         else:
             merged.append(c)
@@ -171,9 +174,10 @@ def run(sb: dict, only=None, force: bool = False) -> None:
             for stale in (out, out.with_suffix(".wav.meta.json")):
                 stale.unlink(missing_ok=True)
             continue
-        fp = fingerprint("narration", n["text"], n.get("delivery", ""), lang, voice_env)
+        # rate joins the key only when set, so lines without one keep their cached audio
+        fp = fingerprint("narration", n["text"], n.get("delivery", ""), lang, voice_env, *([n["rate"]] if n.get("rate") else []))
         run_chain(stage="narration", item=s["id"], chain=chain, registry=REGISTRY, out=out, fp=fp, force=force,
-                  text=n["text"], delivery=n.get("delivery", ""), lang=lang)
+                  text=n["text"], delivery=n.get("delivery", ""), lang=lang, rate=n.get("rate", ""))
 
     # Timeline + subtitles are always rebuilt from whatever audio exists (cheap, no model call).
     durations = {s["id"]: media_duration(DIR / f"{s['id']}.wav") for s in sb["shots"]

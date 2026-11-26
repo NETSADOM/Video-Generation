@@ -124,7 +124,7 @@ def test_timeline_never_overlaps(sb):
 def test_subtitles_split_and_cover_line():
     text = "She walked that road for forty years. Patience was not something she preached. It was something she did."
     chunks = split_subtitle(text)
-    assert all(len(c) <= 84 for c in chunks) and " ".join(chunks) == text
+    assert all(len(c) <= 30 for c in chunks) and " ".join(chunks) == text  # one line per card
     cues = subtitle_cues([{"start": 1.0, "end": 7.0, "subtitle_en": text}])
     assert cues[0]["start"] == 1.0 and abs(cues[-1]["end"] - 7.0) < 1e-6
     assert srt_time(3723.5) == "01:02:03,500"

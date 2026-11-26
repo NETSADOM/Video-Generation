@@ -68,4 +68,4 @@ python -m pipeline.script translate --to am-ET                      # -> storybo
 - [ETHICS.md](ETHICS.md): consent, licences, labelling
 - [REPORT.md](REPORT.md): source for the submitted report
 
-> **Status:** `storyboard.json` holds a DRAFT example (a grandmother's walk to the market in Dessie) with English narration. Replace it with the real family story, set `language.narration` (e.g. `am-ET`), and mark real people `"real_person": true` with a filled consent row in ETHICS.md.
+> **Status:** `storyboard.json` holds the real story, *She Made Her Own Way* (10 shots, 76 s), narrated in English (`en-US`) with English subtitles. Both characters are marked `"real_person": true` and point at consent row C01 in ETHICS.md, which the validator enforces. The earlier sample story (a grandmother's walk to the market in Dessie) is kept in [`examples/market_example.storyboard.json`](examples/market_example.storyboard.json). The current film was made by the keyless chain (Pollinations FLUX keyframes, Ken Burns motion, procedural score, Edge TTS); COSTS.md has the measured run.

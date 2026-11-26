@@ -32,19 +32,20 @@
   "shots": [
     {
       "id": "s01",
-      "duration": 6,
+      "duration": 7,
       "camera": "push_in",
       "transition": "fade",
       "characters": [
         "granny_today"
       ],
       "purpose": "Hook: open on the woman everyone knows today, before we learn where her strength began",
-      "keyframe_prompt": "the elderly woman seated by a sunlit window in a modest Addis Ababa living room, looking straight ahead with quiet strength",
+      "keyframe_prompt": "the elderly woman seated by a sunlit window in a modest Addis Ababa living room, looking straight ahead with quiet strength, warm golden light on her face, natural warm brown skin tones",
       "motion_prompt": "she slowly lifts her gaze toward the window, curtain moves gently",
       "narration": {
         "text": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began.",
         "subtitle_en": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began.",
-        "delivery": "warm, steady, inviting"
+        "delivery": "warm, steady, inviting",
+        "rate": "-16%"
       }
     },
     {
@@ -60,7 +61,8 @@
       "narration": {
         "text": "The house she grew up in was not a safe place for her.",
         "subtitle_en": "The house she grew up in was not a safe place for her.",
-        "delivery": "quiet, serious, slower"
+        "delivery": "quiet, serious, slower",
+        "rate": "-16%"
       }
     },
     {
@@ -113,7 +115,7 @@
     },
     {
       "id": "s06",
-      "duration": 8,
+      "duration": 9,
       "camera": "push_in",
       "characters": [
         "granny_young"
@@ -129,7 +131,7 @@
     },
     {
       "id": "s07",
-      "duration": 7,
+      "duration": 8,
       "camera": "pan_right",
       "characters": [
         "granny_young"
@@ -177,7 +179,7 @@
     },
     {
       "id": "s10",
-      "duration": 8,
+      "duration": 10,
       "camera": "push_in",
       "transition": "fade",
       "purpose": "Hand the inheritance to the viewer: her story becomes their courage",
@@ -195,7 +197,7 @@
     "lyrics": "[instrumental]",
     "bpm": 70,
     "key": "C minor pentatonic (tizita minor)",
-    "duck_db": -14,
+    "duck_db": -18,
     "candidates": 3,
     "chosen": 1,
     "chosen_reason": "TODO: listen to outputs/music/score_c1..c3.wav and write why",
@@ -218,7 +220,7 @@
       {
         "at_shot": "s06",
         "intent": "building, determined",
-        "level": 0.8
+        "level": 0.65
       },
       {
         "at_shot": "s08",

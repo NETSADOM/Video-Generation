@@ -1,0 +1,73 @@
+storyboard ok: 'She Made Her Own Way', 10 shots, 81s, run 20261126T185423Z-d13ba4
+[keyframes]
+  char_granny_young: gemini_image failed [NotConfigured] GEMINI_API_KEY not set
+  char_granny_young: cloudflare failed [NotConfigured] CF_ACCOUNT_ID / CF_API_TOKEN not set
+  char_granny_young: hf_flux failed [NotConfigured] HF_TOKEN not set
+  char_granny_young: pollinations ok in 7.1s
+    pacing pollinations: waiting 39s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T18:55:13.571Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 31s (anonymous rate limit)
+  char_granny_today: pollinations ok in 89.0s
+    pacing pollinations: waiting 42s (anonymous rate limit)
+  s01: pollinations ok in 49.7s
+    pacing pollinations: waiting 38s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T18:57:33.687Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 29s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T18:58:17.257Z","fixUrl":"https); retry 3/4 in 12s
+    pacing pollinations: waiting 31s (anonymous rate limit)
+  s02: pollinations ok in 135.3s
+    pacing pollinations: waiting 41s (anonymous rate limit)
+  s03: pollinations ok in 48.3s
+    pacing pollinations: waiting 39s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T19:00:36.856Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 29s (anonymous rate limit)
+  s04: pollinations ok in 90.2s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+  s05: pollinations ok in 46.4s
+    pacing pollinations: waiting 40s (anonymous rate limit)
+  s06: pollinations ok in 46.7s
+    pacing pollinations: waiting 39s (anonymous rate limit)
+  s07: pollinations ok in 46.9s
+    pacing pollinations: waiting 39s (anonymous rate limit)
+    transient failure (HTTP 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=image","timestamp":"2026-11-26T19:04:25.594Z","fixUrl":"https); retry 2/4 in 12s
+    pacing pollinations: waiting 31s (anonymous rate limit)
+  s08: pollinations ok in 88.4s
+    pacing pollinations: waiting 42s (anonymous rate limit)
+  s09: pollinations ok in 46.7s
+    pacing pollinations: waiting 41s (anonymous rate limit)
+  s10: pollinations ok in 49.0s
+[shots]
+  s01: wan_gradio failed [NotConfigured] WAN_ENDPOINT not set (start gpu/wan_server.py on Colab/Kaggle and paste its URL)
+  s01: kenburns ok in 5.3s
+  s02: kenburns ok in 4.3s
+  s03: kenburns ok in 5.0s
+  s04: kenburns ok in 6.2s
+  s05: kenburns ok in 5.1s
+  s06: kenburns ok in 7.7s
+  s07: kenburns ok in 5.4s
+  s08: kenburns ok in 6.3s
+  s09: kenburns ok in 5.8s
+  s10: kenburns ok in 8.0s
+[music]
+  score_c1: acestep_gradio failed [NotConfigured] ACESTEP_ENDPOINT not set (start gpu/acestep_server.py and paste its URL)
+  score_c1: procedural ok in 3.5s
+  score_c2: procedural ok in 3.4s
+  score_c3: procedural ok in 3.7s
+  score.wav <- candidate 1 of 3 (TODO: listen to outputs/music/score_c1..c3.wav and write why)
+[narration]
+  s01: gemini_tts failed [NotConfigured] GEMINI_API_KEY not set
+  s01: edge_tts ok in 5.9s
+  s02: edge_tts ok in 2.5s
+  s03: cached (edge_tts)
+  s04: cached (edge_tts)
+  s05: cached (edge_tts)
+  s06: cached (edge_tts)
+  s07: cached (edge_tts)
+  s08: cached (edge_tts)
+  s09: cached (edge_tts)
+  s10: cached (edge_tts)
+  timeline: 10 lines, 34 subtitle cards
+[assemble:final]
+  wrote outputs\final\film_16x9.mp4
+  wrote outputs\final\film_9x16.mp4
+done in 1084s - see runs.jsonl (run_id=20261126T185423Z-d13ba4)

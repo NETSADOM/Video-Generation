@@ -3,139 +3,234 @@
     {
       "shot": "s01",
       "start": 0.35,
-      "end": 6.76,
+      "end": 7.38,
       "subtitle_en": "Everyone in our family knows my grandmother as strong. Few of us know where that strength began."
     },
     {
       "shot": "s02",
-      "start": 7.01,
-      "end": 10.63,
+      "start": 7.63,
+      "end": 11.59,
       "subtitle_en": "The house she grew up in was not a safe place for her."
     },
     {
       "shot": "s03",
-      "start": 13.35,
-      "end": 17.86,
+      "start": 14.35,
+      "end": 18.86,
       "subtitle_en": "So one night, she decided that her life would be her own."
     },
     {
       "shot": "s04",
-      "start": 20.35,
-      "end": 26.01,
+      "start": 21.35,
+      "end": 27.01,
       "subtitle_en": "She left with almost nothing. No one walked with her. Only the road."
     },
     {
       "shot": "s05",
-      "start": 27.35,
-      "end": 31.45,
+      "start": 28.35,
+      "end": 32.45,
       "subtitle_en": "She came to Addis Ababa, a city where she knew no one."
     },
     {
       "shot": "s06",
-      "start": 34.35,
-      "end": 40.88,
+      "start": 35.35,
+      "end": 41.88,
       "subtitle_en": "She learned. Night after night, number after number, she wrote herself a new future."
     },
     {
       "shot": "s07",
-      "start": 42.35,
-      "end": 46.89,
+      "start": 44.35,
+      "end": 48.89,
       "subtitle_en": "She studied accounting, and she did not stop until she finished."
     },
     {
       "shot": "s08",
-      "start": 49.35,
-      "end": 56.65,
+      "start": 52.35,
+      "end": 59.65,
       "subtitle_en": "And one day, she graduated. The young woman who left with nothing held a degree with her own name on it."
     },
     {
       "shot": "s09",
-      "start": 57.35,
-      "end": 64.53,
+      "start": 60.35,
+      "end": 67.53,
       "subtitle_en": "Nobody gave her this life. She built it: her own home, her own family, her own way."
     },
     {
       "shot": "s10",
-      "start": 64.78,
-      "end": 71.21,
+      "start": 67.78,
+      "end": 74.21,
       "subtitle_en": "When I feel stuck, I remember her. She did not wait for permission. She made her own way."
     }
   ],
   "subtitles": [
     {
       "start": 0.35,
-      "end": 3.994,
-      "text": "Everyone in our family knows my grandmother as strong."
+      "end": 2.467,
+      "text": "Everyone in our family knows"
     },
     {
-      "start": 3.994,
-      "end": 6.76,
-      "text": "Few of us know where that strength began."
+      "start": 2.467,
+      "end": 4.356,
+      "text": "my grandmother as strong."
     },
     {
-      "start": 7.01,
-      "end": 10.63,
-      "text": "The house she grew up in was not a safe place for her."
+      "start": 4.356,
+      "end": 6.246,
+      "text": "Few of us know where that"
     },
     {
-      "start": 13.35,
-      "end": 17.86,
-      "text": "So one night, she decided that her life would be her own."
+      "start": 6.246,
+      "end": 7.38,
+      "text": "strength began."
     },
     {
-      "start": 20.35,
-      "end": 26.01,
-      "text": "She left with almost nothing. No one walked with her. Only the road."
+      "start": 7.63,
+      "end": 9.722,
+      "text": "The house she grew up in was"
     },
     {
-      "start": 27.35,
-      "end": 31.45,
-      "text": "She came to Addis Ababa, a city where she knew no one."
+      "start": 9.722,
+      "end": 11.59,
+      "text": "not a safe place for her."
     },
     {
-      "start": 34.35,
-      "end": 35.294,
+      "start": 14.35,
+      "end": 16.4,
+      "text": "So one night, she decided"
+    },
+    {
+      "start": 16.4,
+      "end": 18.532,
+      "text": "that her life would be her"
+    },
+    {
+      "start": 18.532,
+      "end": 18.86,
+      "text": "own."
+    },
+    {
+      "start": 21.35,
+      "end": 23.837,
+      "text": "She left with almost nothing."
+    },
+    {
+      "start": 23.837,
+      "end": 25.809,
+      "text": "No one walked with her."
+    },
+    {
+      "start": 25.809,
+      "end": 27.01,
+      "text": "Only the road."
+    },
+    {
+      "start": 28.35,
+      "end": 30.207,
+      "text": "She came to Addis Ababa,"
+    },
+    {
+      "start": 30.207,
+      "end": 32.45,
+      "text": "a city where she knew no one."
+    },
+    {
+      "start": 35.35,
+      "end": 36.317,
       "text": "She learned."
     },
     {
-      "start": 35.294,
-      "end": 40.88,
-      "text": "Night after night, number after number, she wrote herself a new future."
+      "start": 36.317,
+      "end": 38.333,
+      "text": "Night after night, number"
     },
     {
-      "start": 42.35,
-      "end": 46.89,
-      "text": "She studied accounting, and she did not stop until she finished."
+      "start": 38.333,
+      "end": 40.187,
+      "text": "after number, she wrote"
     },
     {
-      "start": 49.35,
-      "end": 51.264,
+      "start": 40.187,
+      "end": 41.88,
+      "text": "herself a new future."
+    },
+    {
+      "start": 44.35,
+      "end": 46.034,
+      "text": "She studied accounting,"
+    },
+    {
+      "start": 46.034,
+      "end": 47.938,
+      "text": "and she did not stop until"
+    },
+    {
+      "start": 47.938,
+      "end": 48.89,
+      "text": "she finished."
+    },
+    {
+      "start": 52.35,
+      "end": 54.301,
       "text": "And one day, she graduated."
     },
     {
-      "start": 51.264,
-      "end": 56.65,
-      "text": "The young woman who left with nothing held a degree with her own name on it."
+      "start": 54.301,
+      "end": 56.398,
+      "text": "The young woman who left with"
     },
     {
-      "start": 57.35,
-      "end": 60.852,
-      "text": "Nobody gave her this life. She built it:"
+      "start": 56.398,
+      "end": 58.277,
+      "text": "nothing held a degree with"
     },
     {
-      "start": 60.852,
-      "end": 64.53,
-      "text": "her own home, her own family, her own way."
+      "start": 58.277,
+      "end": 59.65,
+      "text": "her own name on it."
     },
     {
-      "start": 64.78,
-      "end": 67.264,
-      "text": "When I feel stuck, I remember her."
+      "start": 60.35,
+      "end": 62.684,
+      "text": "Nobody gave her this life."
     },
     {
-      "start": 67.264,
-      "end": 71.21,
-      "text": "She did not wait for permission. She made her own way."
+      "start": 62.684,
+      "end": 63.85,
+      "text": "She built it:"
+    },
+    {
+      "start": 63.85,
+      "end": 66.453,
+      "text": "her own home, her own family,"
+    },
+    {
+      "start": 66.453,
+      "end": 67.53,
+      "text": "her own way."
+    },
+    {
+      "start": 67.78,
+      "end": 69.974,
+      "text": "When I feel stuck, I remember"
+    },
+    {
+      "start": 69.974,
+      "end": 70.276,
+      "text": "her."
+    },
+    {
+      "start": 70.276,
+      "end": 71.789,
+      "text": "She did not wait for"
+    },
+    {
+      "start": 71.789,
+      "end": 72.621,
+      "text": "permission."
+    },
+    {
+      "start": 72.621,
+      "end": 74.21,
+      "text": "She made her own way."
     }
   ],
   "warnings": []

@@ -1,59 +1,135 @@
 1
-00:00:00,350 --> 00:00:03,994
-Everyone in our family knows my grandmother as strong.
+00:00:00,350 --> 00:00:02,467
+Everyone in our family knows
 
 2
-00:00:03,994 --> 00:00:06,760
-Few of us know where that strength began.
+00:00:02,467 --> 00:00:04,356
+my grandmother as strong.
 
 3
-00:00:07,010 --> 00:00:10,630
-The house she grew up in was not a safe place for her.
+00:00:04,356 --> 00:00:06,246
+Few of us know where that
 
 4
-00:00:13,350 --> 00:00:17,860
-So one night, she decided that her life would be her own.
+00:00:06,246 --> 00:00:07,380
+strength began.
 
 5
-00:00:20,350 --> 00:00:26,010
-She left with almost nothing. No one walked with her. Only the road.
+00:00:07,630 --> 00:00:09,722
+The house she grew up in was
 
 6
-00:00:27,350 --> 00:00:31,450
-She came to Addis Ababa, a city where she knew no one.
+00:00:09,722 --> 00:00:11,590
+not a safe place for her.
 
 7
-00:00:34,350 --> 00:00:35,294
-She learned.
+00:00:14,350 --> 00:00:16,400
+So one night, she decided
 
 8
-00:00:35,294 --> 00:00:40,880
-Night after night, number after number, she wrote herself a new future.
+00:00:16,400 --> 00:00:18,532
+that her life would be her
 
 9
-00:00:42,350 --> 00:00:46,890
-She studied accounting, and she did not stop until she finished.
+00:00:18,532 --> 00:00:18,860
+own.
 
 10
-00:00:49,350 --> 00:00:51,264
-And one day, she graduated.
+00:00:21,350 --> 00:00:23,837
+She left with almost nothing.
 
 11
-00:00:51,264 --> 00:00:56,650
-The young woman who left with nothing held a degree with her own name on it.
+00:00:23,837 --> 00:00:25,809
+No one walked with her.
 
 12
-00:00:57,350 --> 00:01:00,852
-Nobody gave her this life. She built it:
+00:00:25,809 --> 00:00:27,010
+Only the road.
 
 13
-00:01:00,852 --> 00:01:04,530
-her own home, her own family, her own way.
+00:00:28,350 --> 00:00:30,207
+She came to Addis Ababa,
 
 14
-00:01:04,780 --> 00:01:07,264
-When I feel stuck, I remember her.
+00:00:30,207 --> 00:00:32,450
+a city where she knew no one.
 
 15
-00:01:07,264 --> 00:01:11,210
-She did not wait for permission. She made her own way.
+00:00:35,350 --> 00:00:36,317
+She learned.
+
+16
+00:00:36,317 --> 00:00:38,333
+Night after night, number
+
+17
+00:00:38,333 --> 00:00:40,187
+after number, she wrote
+
+18
+00:00:40,187 --> 00:00:41,880
+herself a new future.
+
+19
+00:00:44,350 --> 00:00:46,034
+She studied accounting,
+
+20
+00:00:46,034 --> 00:00:47,938
+and she did not stop until
+
+21
+00:00:47,938 --> 00:00:48,890
+she finished.
+
+22
+00:00:52,350 --> 00:00:54,301
+And one day, she graduated.
+
+23
+00:00:54,301 --> 00:00:56,398
+The young woman who left with
+
+24
+00:00:56,398 --> 00:00:58,277
+nothing held a degree with
+
+25
+00:00:58,277 --> 00:00:59,650
+her own name on it.
+
+26
+00:01:00,350 --> 00:01:02,684
+Nobody gave her this life.
+
+27
+00:01:02,684 --> 00:01:03,850
+She built it:
+
+28
+00:01:03,850 --> 00:01:06,453
+her own home, her own family,
+
+29
+00:01:06,453 --> 00:01:07,530
+her own way.
+
+30
+00:01:07,780 --> 00:01:09,974
+When I feel stuck, I remember
+
+31
+00:01:09,974 --> 00:01:10,276
+her.
+
+32
+00:01:10,276 --> 00:01:11,789
+She did not wait for
+
+33
+00:01:11,789 --> 00:01:12,621
+permission.
+
+34
+00:01:12,621 --> 00:01:14,210
+She made her own way.
